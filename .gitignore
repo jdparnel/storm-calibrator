@@ -1,0 +1,33 @@
+# ESP-IDF Build artifacts
+build/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+managed_components/
+
+# Temporary files
+*.tmp
+.DS_Store
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+
+# VS Code user settings (keep workspace settings)
+.vscode/settings.json
+.vscode/c_cpp_properties.json
+
+# Backup files
+*.backup
+sdkconfig.defaults.backup
+
+# Downloaded demo files
+*Demo/
+*.zip
